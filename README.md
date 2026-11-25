@@ -2,12 +2,11 @@
 
 A structured collection of 20 Python scripts covering core programming fundamentals, numerical computing with NumPy, data manipulation with pandas, and data visualization with Matplotlib.
 
-## Download Combined PDF
+## Combined PDF
 
-All 20 scripts are compiled in sequential order (`Q1. 1` through `Q2. 10`) into a single ready-to-print PDF document:
+All 20 scripts (`Q1. 1` through `Q2. 10`) are available in a single formatted PDF file:
 
-- **[Download All_Codes.pdf (Direct Download)](https://github.com/sobuj-here/Python/raw/main/All_Codes.pdf)**
-- [Preview All_Codes.pdf on GitHub](https://github.com/sobuj-here/Python/blob/main/All_Codes.pdf)
+[![Download PDF](https://img.shields.io/badge/Download%20PDF-All__Codes.pdf-2ea44f?style=for-the-badge)](https://github.com/sobuj-here/Python/raw/main/All_Codes.pdf)
 
 ---
 
